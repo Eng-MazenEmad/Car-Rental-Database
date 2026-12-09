@@ -107,7 +107,3 @@ Each member's file includes its own tests:
 | 5      | Reporting and views               |
 | 6      | Trigger and logging               |
 | 7      | Transactions and concurrency      |
-
-## Viva Preparation
-
-See [`Viva_Cheat_Sheet.md`](Viva_Cheat_Sheet.md) for crisp answers to the key technical questions in each area.
